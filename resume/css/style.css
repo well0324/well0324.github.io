@@ -151,7 +151,7 @@ Main Components
   left: 0;
   height: 80px;
   width: 100%;
-  background-color:#28396d;
+  background-color:#2a2a2a;
   visibility: hidden;
   /* enable a 3D-space for children elements */
   -webkit-perspective: 1000px;
@@ -188,7 +188,7 @@ Main Components
   /* this is the 3D rotating navigation */
   position: relative;
   height: 100%;
-  background-color:#28396d;
+  background-color:#2a2a2a;
   /* Force Hardware Acceleration */
   -webkit-transform: translateZ(0);
   -moz-transform: translateZ(0);
@@ -275,13 +275,14 @@ Main Components
   background-position: 0 0;
 }
 .no-touch .cd-3d-nav a:hover {
-  background-color: #2b3145;
+  background-color: #00000060;
 }
 .cd-3d-nav .cd-selected a {
-  background-color: #212635;
+  color: #ffffff;
+  background-color: #00000040;
 }
 .no-touch .cd-3d-nav .cd-selected a:hover {
-  background-color: #212635;
+  background-color: #00000060;
 }
 .cd-3d-nav .cd-selected a::before {
   background-position: 0 -32px;
@@ -304,7 +305,7 @@ Main Components
 @media only screen and (min-width: 768px) {
   .cd-3d-nav a {
     padding: 7.6em 1em 0;
-    color: #ffffff;
+    color: #a9a9a9;
     font-size: 1.3rem;
     font-weight: 600;
     text-align: center;
